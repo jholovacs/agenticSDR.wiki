@@ -1,6 +1,6 @@
 # Downloads
 
-**Latest release: [0.1.4](https://github.com/jholovacs/agenticSDR/releases/tag/v0.1.4)** (commit `fc32bd1ac67f3d8deae7a32c3a420e5e379093a3`)
+**Latest release: [0.1.5](https://github.com/jholovacs/agenticSDR/releases/tag/v0.1.5)** (commit `e330c04b0c0ec5c5f1f3c5f184f238cb2fb9252d`)
 
 Installers are built automatically on every merge to `main`. Version scheme: `0.1.<GitHub Actions run number>`.
 
@@ -8,24 +8,24 @@ Installers are built automatically on every merge to `main`. Version scheme: `0.
 
 | Platform | File | SHA-256 | Notes |
 | --- | --- | --- | --- |
-| Debian / Ubuntu | [agenticsdr_0.1.4_amd64.deb](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.4/agenticsdr_0.1.4_amd64.deb) | `f89f1cb491aed9465981654e8e92be3e110475c009a3653d762e73684f645eac` | `sudo apt install ./…` — asks for OpenAI endpoint; needs `librtlsdr0` |
-| Windows x64 | [AgenticSdr-0.1.4.msi](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.4/AgenticSdr-0.1.4.msi) | `f557d4d80d320824036e4158187e737311622255fd2700aeeb8300628fe12a90` | Installs/upgrades the **AgenticSdr** service in place; Start Menu opens the page |
-| macOS Apple Silicon | [agenticsdr-0.1.4-osx-arm64.zip](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.4/agenticsdr-0.1.4-osx-arm64.zip) | `77e993502c7b4989e32d9d1a1b86b6133d932ea90da5dfa45dc1160848178758` | Unzip, run `./AgenticSdr.Host`; `brew install librtlsdr` |
-| macOS Intel | [agenticsdr-0.1.4-osx-x64.zip](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.4/agenticsdr-0.1.4-osx-x64.zip) | `43d94a6ce0d3a9a0ca808a953faafd337e09ef07147b295e9ee6e65ebc5942d4` | Unzip, run `./AgenticSdr.Host`; `brew install librtlsdr` |
+| Debian / Ubuntu | [agenticsdr_0.1.5_amd64.deb](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.5/agenticsdr_0.1.5_amd64.deb) | `8082d55d528227aa45668e7d38adc71e5f091b3fcdcc92d37fe09a5b5e1611e7` | `sudo apt install ./…` — asks for OpenAI endpoint; needs `librtlsdr0` |
+| Windows x64 | [AgenticSdr-0.1.5.msi](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.5/AgenticSdr-0.1.5.msi) | `abe4e8fe76a0a4f87ce18946e6d4d1fc3032787448576fb9fe5e680e0b0c0a70` | Installs/upgrades the **AgenticSdr** service in place; Start Menu opens the page |
+| macOS Apple Silicon | [agenticsdr-0.1.5-osx-arm64.zip](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.5/agenticsdr-0.1.5-osx-arm64.zip) | `07c63a193caba17422c932166f4ee15d8ce50075b5fa75786c1bad12a3c5edaf` | Unzip, run `./AgenticSdr.Host`; `brew install librtlsdr` |
+| macOS Intel | [agenticsdr-0.1.5-osx-x64.zip](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.5/agenticsdr-0.1.5-osx-x64.zip) | `a208a362c615f5ffe78b2b87d20e213ac0745e4552253d1c795fd002090a01a5` | Unzip, run `./AgenticSdr.Host`; `brew install librtlsdr` |
 
-Full checksum file: [SHA256SUMS.txt](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.4/SHA256SUMS.txt)
+Full checksum file: [SHA256SUMS.txt](https://github.com/jholovacs/agenticSDR/releases/download/v0.1.5/SHA256SUMS.txt)
 
 Verify after download:
 
 ```bash
 sha256sum -c SHA256SUMS.txt
 # Windows (PowerShell):
-# Get-FileHash .\AgenticSdr-0.1.4.msi -Algorithm SHA256
+# Get-FileHash .\AgenticSdr-0.1.5.msi -Algorithm SHA256
 ```
 
 ## Quick start
 
-1. Download the package for your OS from the table above (or the [release page](https://github.com/jholovacs/agenticSDR/releases/tag/v0.1.4)).
+1. Download the package for your OS from the table above (or the [release page](https://github.com/jholovacs/agenticSDR/releases/tag/v0.1.5)).
 2. Install or unzip it.
 3. Open http://127.0.0.1:5088
 4. **Start radio** → **Known channels** → **NOAA weather** to confirm audio.

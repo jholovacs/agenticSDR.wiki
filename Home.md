@@ -8,4 +8,4 @@ Receive-only amateur radio listener for USB SDRs — local web UI at http://127.
 
 **→ [README](https://github.com/jholovacs/agenticSDR/blob/main/README.md)** — features, config, drivers, MCP tools
 
-Latest packaged build: **[0.1.20](https://github.com/jholovacs/agenticSDR/releases/tag/v0.1.20)**
+Latest packaged build: **[0.1.21](https://github.com/jholovacs/agenticSDR/releases/tag/v0.1.21)**
